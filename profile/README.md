@@ -52,13 +52,12 @@ legislature where English is official).
 | Repo | Role |
 |------|------|
 | [.github](https://github.com/rule-institute/.github) | Org profile, control plane, and the org registry (`orgs.yaml`) |
-| [Skills](https://github.com/rule-institute/Skills) | Canonical doctrine: rule-architecture, legal-encoding, legal-testing, dutch-law |
-| [Internal](https://github.com/rule-institute/Internal) | Internal workspace documentation |
+| Skills (private) | Canonical doctrine: rule-architecture, legal-encoding, legal-testing, dutch-law |
+| Internal (private) | Internal workspace documentation |
 
 ## Status
 
 Architecture ratified; the vertical proof of concept (Burgerlijk Wetboek
 Boek 2 — 698 articles as executable, three-valued Swift types) is in active
 development in [swift-nl-wetgever](https://github.com/swift-nl-wetgever).
-Programme state lives on the
-[Rule Work project](https://github.com/orgs/rule-institute/projects/1).
+Programme state lives on the Rule Work project (private).
