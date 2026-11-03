@@ -1,0 +1,30 @@
+# Organization-level record for rule-institute. The brand block is the mark's specification; ratified in
+# rule-institute/.github#4.
+
+brand:
+  mark: "rule.law golden ring, pixel-exact vector on a 32×32 grid (crispEdges)"
+  placement: "The mark lives in each org's avatar, never in a README."
+  invariants: "The warm-white highlights and the navy outline (#121024) never recolor."
+  jurisdictions: "Jurisdiction orgs wear the canonical silver mark; the org name and repository captions carry the jurisdiction."
+  tiers:
+    institute:   { metal: gold,   plane: "#464a5e", logo: brand/logo.svg,        avatar: brand/avatar.svg,             upload: brand/avatar-1024.png }
+    raw:         { metal: bronze, plane: "#464a5e", logo: brand/logo-bronze.svg, avatar: brand/avatar-bronze.svg,      upload: brand/avatar-bronze-1024.png }
+    composition: { metal: silver, plane: "#464a5e", logo: brand/logo-silver.svg, avatar: brand/avatar-silver.svg,      upload: brand/avatar-silver-1024.png }
+    application: { metal: gold,   plane: "#121024",                              avatar: brand/avatar-application.svg, upload: brand/avatar-application-1024.png }
+  exports: "avatar-1024.png for the GitHub uploader, avatar-400.png for X, avatar-64.png and avatar-32.png for favicons."
+  socialCards:
+    glyph: brand/glyph-ring.svg
+    roles:
+      meta:        { from: "#f3c309", to: "#dd981c", ink: "#924c24", caption: INSTITUTE }
+      legislature: { from: "#bf6a22", to: "#924c24", ink: "#924c24", caption: STATUTE }
+      judiciary:   { from: "#bf6a22", to: "#924c24", ink: "#924c24", caption: JUDGMENT }
+      composition: { from: "#464a5e", to: "#121024", ink: "#464a5e", caption: COMPOSITION }
+      application: { from: "#dd981c", to: "#121024", ink: "#901d0f", caption: APPLICATION }
+  palette:
+    outline: "#121024"
+    golds: ["#f3c309", "#dd981c"]
+    ambers: ["#bf6a22", "#924c24"]
+    deepRed: "#901d0f"
+    paleGold: "#efd978"
+    warmWhite: "#f6f3e6"
+    slate: "#464a5e"
