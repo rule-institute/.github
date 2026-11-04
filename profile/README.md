@@ -21,7 +21,7 @@ The architecture was ratified on 2026-08-03
 | Meta (skills, CI, inventory, control plane) | rule-institute | — |
 | Raw authority encodings | swift-nl-wetgever, swift-nl-hoge-raad, swift-eu-legislature, swift-us-nv-legislature, … | Apache-2.0 |
 | Composition (engine + per-jurisdiction) | rule-law; nl-rule-law, eu-rule-law, us-rule-law, … | AGPL-3.0-only + commercial |
-| Application | rule-legal; nl-rule-legal, … | Closed |
+| Application | rule-legal | Closed |
 
 - **Raw encodings are literal.** One repository per statute (named by its
   official register key) or per judgment (named by its ECLI), encoding the
