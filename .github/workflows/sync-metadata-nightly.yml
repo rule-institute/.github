@@ -30,8 +30,7 @@
 #
 #  1. VISIBILITY. The upstream per-org enumeration is hardcoded to
 #     `visibility=public` and exposes no input to change it. The rule
-#     encoding fleet is deliberately PRIVATE until the vertical proof and
-#     engine demo publish together (ratified anti-fork lever, Goal #1), so
+#     encoding fleet is deliberately PRIVATE for now, so
 #     enumeration currently returns zero for it — measured verbatim:
 #     "Enumerated 0 repos from org 'swift-nl-wetgever'" against an org
 #     holding 1,060 private repositories. Upstream parameterization is
