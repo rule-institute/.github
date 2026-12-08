@@ -2,7 +2,7 @@
 
 Legal materials encoded as typed Swift packages: statutes, judgments and regulation, one repository per document. A provision becomes a type whose construction proves the proposition holds, and an unknown fact stays unknown (`Bool?`, strong Kleene logic) instead of collapsing into a premature verdict.
 
-This page is the entry point for people and agents. Every rule on the [Swift Institute](https://github.com/swift-institute)'s page holds here too, and these packages run its checks. What follows is what is particular to legal packages.
+This page is the entry point for people and agents. Every rule on [rule.codes](https://github.com/rule-codes)' organization page holds here too, and these packages run its checks. What follows is what is particular to legal packages.
 
 ## Organizations
 
@@ -13,11 +13,11 @@ One organization per authority, named `swift-<jurisdiction>-<authority>` with th
 - **Literal.** A statute package is named by its official register key and a judgment package by its ECLI. It encodes the document as written: no interpretation, no vocabulary the document does not use.
 - **Dated.** Statute packages follow dated consolidations of the official register. Judgment packages are written once.
 - **Generated.** A statute package's text is produced by the encoder, never edited by hand. A package on an older encoding is regenerated, not patched.
-- **Downward only.** A legal package depends on Swift Institute packages and on the legal packages its text cites. A judgment never depends on a statute: it states whether a statute applies as a proposition. The substrate (ternary logic, construction macros, test support) belongs to the Swift Institute, which never depends on anything here.
+- **Downward only.** A legal package depends on rule.codes packages and on the legal packages its text cites. A judgment never depends on a statute: it states whether a statute applies as a proposition. The substrate (ternary logic, construction macros, test support) belongs to rule.codes, which never depends on anything here.
 
 ## State
 
-GitHub is the only state outside the code: issues and the organization's private project. Prose is one `README.md` per package, as on the Swift Institute's page.
+GitHub is the only state outside the code: issues and the organization's private project. Prose is one `README.md` per package, as on rule.codes' page.
 
 ## Status
 

@@ -1,12 +1,11 @@
-# The Rule Institute's organizations, read by sync-metadata-nightly.yml.
-# The workflow reads `name` and sweeps the records whose `status` is
-# active; `role` and `jurisdiction` describe the organization.
+# The Rule Institute's organizations: `name` is the GitHub organization,
+# `role` and `jurisdiction` describe it, `status` says whether it holds packages.
 #
 # Schema:
 #   - name:         GitHub organization slug
 #     role:         meta | raw | reserved
 #     jurisdiction: ISO 3166 path (nl, eu, us, us-nv, ...) or null
-#     status:       active | reserved | frozen
+#     status:       active | reserved
 #
 # role:
 #   meta      — the institute's own organization
@@ -15,9 +14,8 @@
 #   reserved  — holds a name; never holds packages
 #
 # status:
-#   active    — swept
+#   active    — holds packages
 #   reserved  — holds the name; profile only, no packages
-#   frozen    — not swept
 #
 # Each repository's LICENSE.md states its licence.
 
